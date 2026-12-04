@@ -1,0 +1,6 @@
+Doctor Availability Feature
+
+1. Display available doctors.
+2. Show doctor time slots.
+3. Allow patients to select a slot.
+4. Display unavailable slots.
